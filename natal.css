@@ -21,21 +21,21 @@
 }
 
 .christmas-snow::before {
-  --snow-width: 140.8px;
+  --snow-width: 70.4px;
   --snow-duration: 15s;
   background-image:
-    radial-gradient(circle at 23px 33px, #fff 1.5px, #637b91a0 2px, transparent 3px),
-    radial-gradient(circle at 134px 105px, #fff 2px, #637b9180 2.5px, transparent 4px),
-    radial-gradient(circle at 89px 189px, #fff 1px, #637b91a0 1.5px, transparent 2.5px);
+    radial-gradient(circle at 11.5px 33px, #fff 1.5px, #637b91a0 2px, transparent 3px),
+    radial-gradient(circle at 67px 105px, #fff 2px, #637b9180 2.5px, transparent 4px),
+    radial-gradient(circle at 44.5px 189px, #fff 1px, #637b91a0 1.5px, transparent 2.5px);
   opacity: .62;
 }
 
 .christmas-snow::after {
-  --snow-width: 198.4px;
+  --snow-width: 99.2px;
   --snow-duration: 23s;
   background-image:
-    radial-gradient(circle at 141px 63px, #fff 2px, #637b9180 3px, transparent 4.5px),
-    radial-gradient(circle at 178px 143px, #fff 1.5px, #637b91a0 2px, transparent 3px);
+    radial-gradient(circle at 70.5px 63px, #fff 2px, #637b9180 3px, transparent 4.5px),
+    radial-gradient(circle at 89px 143px, #fff 1.5px, #637b91a0 2px, transparent 3px);
   opacity: .54;
 }
 
