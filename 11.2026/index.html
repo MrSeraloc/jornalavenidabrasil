@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#e30613" />
+    <meta name="description" content="Encarte digital da Drogaria Total. Navegue pelas ofertas." />
+    <title>Ofertas Drogaria Total</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" id="topo">
+        <div class="edition-strip">
+          <div class="page-container edition-inner">
+            <span><span class="live-dot"></span> Encarte de ofertas <strong>Ed. Novembro 2026</strong></span>
+            <span>Encarte digital</span>
+          </div>
+        </div>
+        <div class="page-container compact-header">
+          <a class="brand" href="#topo" aria-label="Drogaria Total - in&iacute;cio">
+            <span class="brand-mark" aria-hidden="true"><span></span><i></i></span>
+            <span class="brand-copy"><span class="brand-name">Drogaria<span>Total</span></span><span class="brand-subtitle">Ofertas que fazem bem</span></span>
+          </a>
+          <button class="share-button" data-action="share-site"><span class="icon" data-icon="share"></span><span>Compartilhar</span></button>
+        </div>
+      </header>
+
+      <main>
+        <section class="feed-shell" id="ofertas" aria-labelledby="feed-title">
+          <div class="feed-intro">
+            <span class="feed-kicker">Caderno digital &middot; Especial 30 anos</span>
+            <h1 id="feed-title">Ofertas que fazem<br /><em>bem.</em></h1>
+            <p>Role para navegar pelo encarte completo.</p>
+            <div class="feed-meta"><span><strong id="feed-count">50</strong> artes em sequ&ecirc;ncia</span><span class="scroll-tip"><span class="icon" data-icon="arrow-down"></span> &eacute; s&oacute; deslizar</span></div>
+          </div>
+
+          <div class="offer-feed" id="offer-feed" aria-live="polite"></div>
+          <div class="feed-sentinel" id="feed-sentinel" aria-hidden="true"><span class="loader"></span></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <h2>N&atilde;o h&aacute; imagens para exibir.</h2>
+            <p>Atualize a p&aacute;gina para tentar novamente.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="page-container footer-inner">
+          <div class="footer-brand"><span class="brand-mark small" aria-hidden="true"><span></span><i></i></span> Drogaria<span>Total</span></div>
+          <p>Consulte as condi&ccedil;&otilde;es e a disponibilidade na loja.</p>
+        </div>
+      </footer>
+    </div>
+
+    <button class="back-top" data-action="scroll-top" aria-label="Voltar ao topo"><span class="icon" data-icon="arrow-up"></span></button>
+
+    <div class="modal-backdrop" id="offer-modal" hidden>
+      <div class="modal-dialog offer-dialog" role="dialog" aria-modal="true" aria-label="Imagem ampliada da oferta">
+        <button class="close-button offer-close" data-action="close-modal" aria-label="Fechar"><span class="icon" data-icon="x"></span></button>
+        <img id="offer-image" src="" alt="" data-action="close-modal" />
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">&#10003;</span><span id="toast-message">Link copiado!</span></div>
+    <script src="app.js"></script>
+      <script data-goatcounter="https://drogariatotal.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
