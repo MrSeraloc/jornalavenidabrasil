@@ -1,0 +1,49 @@
+.edition-strip {
+  background: linear-gradient(105deg, #133d32, #205345);
+}
+
+.christmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.christmas-snow::before,
+.christmas-snow::after {
+  position: absolute;
+  inset: -240px 0 0;
+  content: "";
+  background-repeat: repeat;
+  background-size: var(--snow-width) 240px;
+  animation: christmas-snowfall var(--snow-duration) linear infinite;
+}
+
+.christmas-snow::before {
+  --snow-width: 176px;
+  --snow-duration: 15s;
+  background-image:
+    radial-gradient(circle at 23px 33px, #fff 1.5px, #637b91a0 2px, transparent 3px),
+    radial-gradient(circle at 168px 105px, #fff 2px, #637b9180 2.5px, transparent 4px),
+    radial-gradient(circle at 89px 189px, #fff 1px, #637b91a0 1.5px, transparent 2.5px);
+  opacity: .62;
+}
+
+.christmas-snow::after {
+  --snow-width: 248px;
+  --snow-duration: 23s;
+  background-image:
+    radial-gradient(circle at 141px 63px, #fff 2px, #637b9180 3px, transparent 4.5px),
+    radial-gradient(circle at 222px 143px, #fff 1.5px, #637b91a0 2px, transparent 3px);
+  opacity: .54;
+}
+
+@keyframes christmas-snowfall {
+  from { transform: translateY(0); }
+  to { transform: translateY(240px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-snow { display: none; }
+}
